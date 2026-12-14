@@ -1,0 +1,27 @@
+# 不公開：原始素材與 agent 整理的概念頁
+raw/
+wiki/
+
+# 不公開：草稿與日記
+**/drafts/
+**/草稿/
+**/日記/
+**/diary/
+
+# 不公開：Obsidian 個人設定
+.obsidian/
+.trash/
+
+# 不公開：任何金鑰與密碼檔
+.env
+.env.*
+*.key
+*.pem
+*secret*
+*token*
+
+# 系統與建置產生的檔案
+.DS_Store
+Thumbs.db
+public/
+node_modules/
